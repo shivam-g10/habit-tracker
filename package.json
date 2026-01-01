@@ -1,0 +1,68 @@
+{
+  "name": "habit-tracking-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Habit tracking monorepo with React frontend, NestJS backend, and Tauri mobile app",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:watch": "turbo run test:watch",
+    "test:coverage": "turbo run test:coverage",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "validate": "turbo run lint test type-check",
+    "deps:check": "node scripts/check-deps.js",
+    "deps:update": "node scripts/update-deps.js",
+    "deps:audit": "pnpm audit && pnpm audit --recursive",
+    "version": "changeset version",
+    "changelog": "changeset",
+    "supabase:types": "pnpm --filter @habit-tracking/lib-supabase types:generate",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "turbo:build": "turbo run build",
+    "turbo:test": "turbo run test",
+    "changeset": "changeset",
+    "release": "changeset publish",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^18.4.4",
+    "@commitlint/config-conventional": "^18.4.4",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/react": "^14.1.2",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "@changesets/cli": "^2.27.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "husky": "^8.0.3",
+    "jest": "^29.7.0",
+    "lint-staged": "^15.2.0",
+    "prettier": "^3.1.1",
+    "turbo": "^1.11.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivam-g10/habit-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shivam-g10/habit-tracker/issues"
+  },
+  "homepage": "https://github.com/shivam-g10/habit-tracker#readme"
+}
+

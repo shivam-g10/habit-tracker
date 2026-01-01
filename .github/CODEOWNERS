@@ -1,0 +1,18 @@
+# Global owners
+* @habit-tracking/team
+
+# Apps
+/apps/frontend/ @habit-tracking/frontend-team
+/apps/backend/ @habit-tracking/backend-team
+/apps/mobile/ @habit-tracking/mobile-team
+
+# Packages
+/packages/shared/ @habit-tracking/team
+/packages/lib/ @habit-tracking/team
+
+# Configuration files
+/.github/ @habit-tracking/devops
+/turbo.json @habit-tracking/devops
+/.renovate.json @habit-tracking/devops
+/package.json @habit-tracking/team
+
